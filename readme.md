@@ -67,6 +67,7 @@ Sponsored by [KhmerScan](https://khmerscan.com/) (បម្លែងរូបភ
 - [netra-ai-lab/Romanized-Khmer-to-Khmer-Transliteration](https://github.com/netra-ai-lab/Romanized-Khmer-to-Khmer-Transliteration) Romanized Khmer to Khmer script transliteration using an attention-based BiGRU.
 - [rinabuoy/khmer-nlp-kcc](https://github.com/rinabuoy/khmer-nlp-kcc) Khmer word segmentation, POS tagging, and sentiment polarity.
 - [IDRI-LAB/Khmer-NLP-Tools](https://github.com/IDRI-LAB/Khmer-NLP-Tools) khnlp: a Khmer NLP library in Python from the CADT research team.
+- [MoriartyPuth/khpdf](https://github.com/MoriartyPuth/khpdf) Get clean Khmer Unicode out of PDFs that copy-paste mangles, legacy Limon fonts included.
 
 
 ### 3. Datasets
@@ -199,6 +200,7 @@ Sponsored by [KhmerScan](https://khmerscan.com/) (បម្លែងរូបភ
 - [sumnim/VoxCPM2-Khmer](https://huggingface.co/sumnim/VoxCPM2-Khmer) VoxCPM2 text-to-speech adapted for Khmer.
 - [Darayut/khmer-text-recognition](https://huggingface.co/Darayut/khmer-text-recognition) Khmer text-line recognition model.
 - [mrrtmob/khmer-tts](https://huggingface.co/spaces/mrrtmob/khmer-tts) Khmer text-to-speech demo.
+- [MoriartyPuth/neam](https://github.com/MoriartyPuth/neam) Khmer named entity recognition: finds people, organizations and places in news text. Runs offline on CPU.
 
 
 ### 6. Blog / Slides
