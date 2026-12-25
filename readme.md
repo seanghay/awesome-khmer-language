@@ -68,6 +68,7 @@ Sponsored by [KhmerScan](https://khmerscan.com/) (បម្លែងរូបភ
 - [rinabuoy/khmer-nlp-kcc](https://github.com/rinabuoy/khmer-nlp-kcc) Khmer word segmentation, POS tagging, and sentiment polarity.
 - [IDRI-LAB/Khmer-NLP-Tools](https://github.com/IDRI-LAB/Khmer-NLP-Tools) khnlp: a Khmer NLP library in Python from the CADT research team.
 - [MoriartyPuth/khpdf](https://github.com/MoriartyPuth/khpdf) Get clean Khmer Unicode out of PDFs that copy-paste mangles, legacy Limon fonts included.
+- [KhmerDesk](https://khmerdesk.com/en/khmer/font-studio/) Browser tool for Limon↔Unicode conversion, Khmer amount in words and transparent PNG text in open-source Khmer fonts.
 
 
 ### 3. Datasets
