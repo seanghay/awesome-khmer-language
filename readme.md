@@ -102,6 +102,7 @@ Sponsored by [KhmerScan](https://khmerscan.com/) (បម្លែងរូបភ
 - [mrrtmob/khmer_english_ocr_image_line](https://huggingface.co/datasets/mrrtmob/khmer_english_ocr_image_line) 12M synthetic Khmer/English text-line images for OCR training.
 - [SoyVitou/khmer-handwritten-dataset-4.2k](https://huggingface.co/datasets/SoyVitou/khmer-handwritten-dataset-4.2k) Khmer handwritten text dataset.
 - [khopilot/khmer-lexicon](https://huggingface.co/datasets/khopilot/khmer-lexicon) Khmer lexicon.
+- [Health Vietnam Khmer Corpus & Exports](https://github.com/healthvietnam/healthvietnam.com/tree/main/locales/km) Open CC BY 4.0 multilingual medical & clinical resource with Khmer Markdown guides and 9,748 aligned 8-language CSV rows (topics, calculators, categories).
 
 ### 4. Research Papers
 
